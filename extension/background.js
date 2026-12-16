@@ -383,7 +383,6 @@ chrome.runtime.onInstalled.addListener(async (details) => {
   rescheduleAutoExport();
   rescheduleAutoArchive();
   rescheduleGhostScan();
-  try { chrome.runtime.setUninstallURL?.("https://tabbankruptcy.lovable.app/uninstalled"); } catch {}
   if (details.reason === "install") {
     const recovered = await restoreFromStorageSync();
     if (Array.isArray(recovered) && recovered.length) {

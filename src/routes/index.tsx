@@ -1067,7 +1067,7 @@ function LoadUnpackedVisual({ T }: { T: TFn }) {
             <div className="text-[11px] font-semibold">TabBankruptcy</div>
             <div className="text-[9px] text-neutral-500 truncate">{T("sub")}</div>
           </div>
-          <span className="text-[9px] font-mono text-neutral-400">1.6.0</span>
+          <span className="text-[9px] font-mono text-neutral-400">1.6.1</span>
         </div>
       </div>
     </div>
