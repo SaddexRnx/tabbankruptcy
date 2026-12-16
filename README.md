@@ -1,78 +1,72 @@
 # TabBankruptcy
 
-A Chrome and Firefox extension that saves all your open tabs as a named session, closes them, and lets you restore them later. No account, no server, no tracking.
+Too many tabs? Save them all as a named session, close them, and bring them back when you need them. For Chrome, Edge, Brave and Firefox. No account, no server, no tracking.
 
-The landing page is built with TanStack Start and lives in `src/`.
+[![CI](https://github.com/SaddexRnx/tabbankruptcy/actions/workflows/ci.yml/badge.svg)](https://github.com/SaddexRnx/tabbankruptcy/actions/workflows/ci.yml)
 
-[Install for Chromium](public/tab-bankruptcy-chromium.zip) · [Install for Firefox](public/tab-bankruptcy-firefox.zip) · [Live site](https://tabbankruptcy.lovable.app)
-
-## About
-
-I made this for myself first. I had too many tabs open and no good way to park them without losing them. It stays local because I don't think your browsing habits belong on someone else's server. I'm Saddek, a developer in Algeria. My other projects are at [saddexrnx.github.io](https://saddexrnx.github.io) and I'm reachable on [Telegram](https://t.me/Saddex_x).
+**[Download for Chrome, Edge, Brave](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-chromium.zip)** · **[Download for Firefox](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-firefox.zip)**
 
 ## Why I made it
 
-I kept dozens of tabs open "for later" and never actually read them. Closing them all felt like losing something. This extension saves everything first, then gives you a clean slate. When you need a tab back, you restore the whole session or just the ones you want.
-
-Everything stays in your browser. The only thing that leaves your machine is an optional Google Drive backup, and that uses your own OAuth client ID so the extension never sees your credentials.
+I kept dozens of tabs open "for later" and never read them, but closing them felt like losing something. This saves everything first, then gives you a clean window. You can restore the whole session or only the tabs you want.
 
 ## What it does
 
-- Save and close all tabs in one click, then restore them fully or partially later
-- Search, tag, and filter sessions, add notes, and restore or delete in bulk
-- Keep up to 20 previous versions of a session
-- Undo a declare, restore, or delete for 12 seconds
-- Move idle tabs to the side panel to free up memory
-- Find and close duplicate, suspended, or idle tabs
-- Set per-domain rules to always pin or never archive certain sites
-- Schedule exports and scans, with notifications
-- Optional Google Drive backup using your own OAuth client
-- Optional PIN lock using PBKDF2-SHA256
-- A log of everything the extension did
-- Keyboard shortcuts: `Ctrl+Shift+B` to declare, `Ctrl+Shift+X` to restore, `Ctrl+Shift+L` for the dashboard
+- Saves and closes every tab in one click, with 12 seconds to undo
+- Restores a whole session or single tabs
+- Search, tags, notes, and up to 20 older versions of each session
+- Moves idle tabs to the side panel to free memory
+- Finds duplicate, sleeping and idle tabs
+- Rules per site: always pin, or never archive
+- Scheduled exports and scans
+- Optional PIN lock, and optional Google Drive backup with your own Google client ID
 - Eight languages: English, Spanish, French, German, Arabic, Chinese, Portuguese, Japanese
+
+| Shortcut | Action |
+| --- | --- |
+| `Ctrl+Shift+B` | Open TabBankruptcy |
+| `Ctrl+Shift+X` | Save and close all tabs |
+| `Ctrl+Shift+L` | Restore the last session |
+
+On a Mac, use `Command` instead of `Ctrl`. You can change them in your browser's extension settings.
 
 ## Install
 
-Download the zip for your browser and unzip it.
+**Chrome, Edge, Brave**
 
-For **Chrome, Edge, or Brave**, open `chrome://extensions`, turn on Developer mode, click "Load unpacked", and select the unzipped folder.
+1. Download the zip above and unzip it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the unzipped folder.
 
-For **Firefox**, open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on", and pick `manifest.json`. Note that temporary add-ons disappear when Firefox restarts.
+**Firefox 115 or newer**
 
-To build from source:
+1. Download the zip above and unzip it.
+2. Open `about:debugging#/runtime/this-firefox`.
+3. Click **Load Temporary Add-on** and choose `manifest.json`.
+
+Firefox removes temporary add-ons when it restarts. Export your sessions first from the settings page.
+
+## Privacy
+
+Everything stays in your browser's storage. The extension asks for access to all sites because it needs each tab's title and address to save it. It doesn't read page content, and it sends nothing anywhere unless you turn on a backup yourself (Google Drive, or your own server address).
+
+## Build it yourself
 
 ```sh
 cd extension
 bun install
-bun run build:chromium   # or build:firefox
+bun run build:chromium   # output in dist/
+bun run build:firefox    # output in dist-firefox/
 ```
 
-The output lands in `extension/dist/` or `extension/dist-firefox/`.
-
-## Run the landing page
-
-```sh
-bun install
-bun run dev
-```
-
-## Layout
+The landing page lives in the main folder: `bun install`, then `bun run dev`.
 
 ```
-extension/   Manifest V3 extension (React, Vite, Tailwind)
-src/         Landing page (TanStack Start)
-public/      Packaged extension zips and static assets
+extension/   the extension (Manifest V3, React, Vite)
+src/         the landing page (TanStack Start)
+public/      ready-made zips
 ```
-
-## Privacy
-
-Everything runs locally. There is no analytics and no external server. Google Drive sync is opt-in and uses your own OAuth client ID.
 
 ## License
 
-MIT
-
-## Contact
-
-Questions or feedback: [@Saddex_x](https://t.me/Saddex_x) on Telegram.
+MIT. Built by [Saddek Renane](https://github.com/SaddexRnx), a developer in Algeria. Questions: [Telegram](https://t.me/Saddex_x).

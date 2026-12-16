@@ -33,3 +33,7 @@ dist-ssr
 
 # Local environment files
 .env
+
+# Built extension (shipped as zips in public/)
+extension/dist
+extension/dist-firefox
