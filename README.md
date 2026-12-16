@@ -4,7 +4,7 @@ Too many tabs? Save them all as a named session, close them, and bring them back
 
 [![CI](https://github.com/SaddexRnx/tabbankruptcy/actions/workflows/ci.yml/badge.svg)](https://github.com/SaddexRnx/tabbankruptcy/actions/workflows/ci.yml)
 
-**[Download for Chrome, Edge, Brave](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-chromium.zip)** · **[Download for Firefox](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-firefox.zip)**
+**[Download for Chrome, Edge, Brave](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-chromium.zip)** · **[Download for Firefox](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-firefox.zip)** · [Website](https://tabbankruptcy.sdxrnx.xyz)
 
 ## Why I made it
 
