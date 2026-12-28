@@ -6,14 +6,18 @@ Too many tabs? Save them all as a named session, close them, and bring them back
 
 **[Download for Chrome, Edge, Brave](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-chromium.zip)** · **[Download for Firefox](https://github.com/SaddexRnx/tabbankruptcy/raw/main/public/tab-bankruptcy-firefox.zip)** · [Website](https://tabbankruptcy.sdxrnx.xyz)
 
+![Your open tabs as a pile, the saved list, and one session opened](./docs/light.webp)
+
+![Dark theme and Arabic](./docs/dark-arabic.webp)
+
 ## Why I made it
 
 I kept dozens of tabs open "for later" and never read them, but closing them felt like losing something. This saves everything first, then gives you a clean window. You can restore the whole session or only the tabs you want.
 
 ## What it does
 
-- Saves and closes every tab in one click, with 12 seconds to undo
-- Restores a whole session or single tabs
+- Saves and closes every tab in one click, with 5 minutes to undo
+- Opens a whole session again, or one tab from it
 - Search, tags, notes, and up to 20 older versions of each session
 - Moves idle tabs to the side panel to free memory
 - Finds duplicate, sleeping and idle tabs
@@ -44,11 +48,11 @@ On a Mac, use `Command` instead of `Ctrl`. You can change them in your browser's
 2. Open `about:debugging#/runtime/this-firefox`.
 3. Click **Load Temporary Add-on** and choose `manifest.json`.
 
-Firefox removes temporary add-ons when it restarts. Export your sessions first from the settings page.
+Firefox removes temporary add-ons when it restarts. Export your sessions first from the Saved tab.
 
 ## Privacy
 
-Everything stays in your browser's storage. The extension asks for access to all sites because it needs each tab's title and address to save it. It doesn't read page content, and it sends nothing anywhere unless you turn on a backup yourself (Google Drive, or your own server address).
+Everything stays in your browser's storage. The extension sees each tab's title and address, because that is what it saves. It can't read or change any page, and it sends nothing anywhere unless you turn on a backup yourself (Google Drive, or your own server, which the browser asks you to allow).
 
 ## Build it yourself
 
@@ -57,6 +61,7 @@ cd extension
 bun install
 bun run build:chromium   # output in dist/
 bun run build:firefox    # output in dist-firefox/
+bun run package          # both, plus the zips in public/
 ```
 
 The landing page lives in the main folder: `bun install`, then `bun run dev`.

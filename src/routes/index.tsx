@@ -35,7 +35,7 @@ const I18N: Record<string, Record<string, string>> = {
   en: {
     tagline: "Chrome & Firefox extension · Manifest V3",
     guide: "How to install",
-    versionBadge: "v1.6 · Auto-Archive & Ghost Checker",
+    versionBadge: "v2.0",
     heroLead: "Hoarding tabs?",
     heroAccent: "Declare bankruptcy.",
     sub: "One click saves every open tab into a named session, closes them all, and frees your RAM. Restore anytime, no account required.",
@@ -61,9 +61,9 @@ const I18N: Record<string, Record<string, string>> = {
     f13t: "Per-Domain Rules", f13b: "Never archive your favourite sites; always keep others pinned. Configure in Options.",
     f14t: "Scheduled Automation", f14b: "Auto-export sessions and scan ghost tabs on a schedule and timezone you choose.",
     faq6q: "How does Google Drive backup work?",
-    faq6a: "Optional. In Options paste your own Google OAuth Client ID and sign in — TabBankruptcy pushes an encrypted snapshot into Drive's hidden appDataFolder (only this extension can read it). Restore on any browser after signing in. Nothing leaves your device unless you enable it.",
+    faq6a: "Optional. In Options paste your own Google OAuth Client ID and sign in — TabBankruptcy pushes a snapshot into Drive's hidden appDataFolder (only this extension can read it). Restore on any browser after signing in. Nothing leaves your device unless you enable it.",
     faq7q: "How does the PIN lock work?",
-    faq7a: "Set a PIN in Options and the popup asks for it every time it opens. The PIN is salted and hashed with PBKDF2-SHA256 (250k iterations) — we never store the raw PIN. Forget it? Remove the extension data in chrome://extensions and start fresh.",
+    faq7a: "Set a PIN in Options and the popup asks for it every time it opens. The PIN is salted and hashed with PBKDF2-SHA256 (100k iterations) — we never store the raw PIN. Forget it? Remove the extension data in chrome://extensions and start fresh.",
     faq8q: "What are per-domain rules?",
     faq8a: "In Options you can add domains that should never be auto-archived (e.g. your inbox) and domains that should always stay pinned. Rules apply to Auto-Archive and the Ghost Tab Checker.",
     // install
@@ -125,7 +125,7 @@ const I18N: Record<string, Record<string, string>> = {
   es: {
     tagline: "Extensión de Chrome y Firefox · Manifest V3",
     guide: "Cómo instalar",
-    versionBadge: "v1.6 · Auto-Archivo y Verificador de Fantasmas",
+    versionBadge: "v2.0",
     heroLead: "¿Acumulas pestañas?",
     heroAccent: "Declara la bancarrota.",
     sub: "Con un clic guarda cada pestaña en una sesión, las cierra todas y libera tu RAM. Restaura cuando quieras, sin cuenta.",
@@ -152,7 +152,7 @@ const I18N: Record<string, Record<string, string>> = {
     faq6q: "¿Cómo funciona la copia en Google Drive?",
     faq6a: "Opcional. En Opciones pega tu propio Client ID OAuth de Google e inicia sesión — TabBankruptcy sube un snapshot a la carpeta oculta appDataFolder de Drive (solo esta extensión puede leerla). Restaura en cualquier navegador. Nada sale de tu dispositivo salvo que lo actives.",
     faq7q: "¿Cómo funciona el bloqueo por PIN?",
-    faq7a: "Configura un PIN en Opciones y el popup lo pedirá cada vez que se abra. Se guarda con sal y PBKDF2-SHA256 (250k iteraciones) — nunca en claro. ¿Olvido? Borra los datos de la extensión en chrome://extensions y empieza de cero.",
+    faq7a: "Configura un PIN en Opciones y el popup lo pedirá cada vez que se abra. Se guarda con sal y PBKDF2-SHA256 (100k iteraciones) — nunca en claro. ¿Olvido? Borra los datos de la extensión en chrome://extensions y empieza de cero.",
     faq8q: "¿Qué son las reglas por dominio?",
     faq8a: "En Opciones añades dominios que nunca se auto-archivan (p. ej. tu correo) y dominios que siempre permanecen fijados. Se aplican al Auto-Archivo y al Verificador de Fantasmas.",
     installKicker: "Cómo instalar",
@@ -208,7 +208,7 @@ const I18N: Record<string, Record<string, string>> = {
   fr: {
     tagline: "Extension Chrome & Firefox · Manifest V3",
     guide: "Guide d'installation",
-    versionBadge: "v1.6 · Auto-Archive & Vérificateur de Fantômes",
+    versionBadge: "v2.0",
     heroLead: "Trop d'onglets ?",
     heroAccent: "Déclarez faillite.",
     sub: "Un clic enregistre chaque onglet dans une session, les ferme tous et libère la RAM. Restaurez quand vous voulez, sans compte.",
@@ -234,7 +234,7 @@ const I18N: Record<string, Record<string, string>> = {
     faq6q: "Comment fonctionne la sauvegarde Google Drive ?",
     faq6a: "Optionnelle. Dans Options collez votre propre Client ID OAuth Google et connectez-vous — TabBankruptcy pousse un snapshot dans le dossier caché appDataFolder de Drive (lisible uniquement par cette extension). Restaurez sur n'importe quel navigateur. Rien ne sort de votre appareil sans activation.",
     faq7q: "Comment fonctionne le verrou PIN ?",
-    faq7a: "Définissez un PIN dans Options et la popup le demande à chaque ouverture. Il est salé et hashé avec PBKDF2-SHA256 (250k itérations) — jamais stocké en clair. Oublié ? Effacez les données de l'extension dans chrome://extensions et recommencez.",
+    faq7a: "Définissez un PIN dans Options et la popup le demande à chaque ouverture. Il est salé et hashé avec PBKDF2-SHA256 (100k itérations) — jamais stocké en clair. Oublié ? Effacez les données de l'extension dans chrome://extensions et recommencez.",
     faq8q: "Que sont les règles par domaine ?",
     faq8a: "Dans Options vous ajoutez des domaines à ne jamais auto-archiver (ex : votre boîte mail) et des domaines à toujours épingler. Les règles s'appliquent à l'Auto-Archive et au Vérificateur de Fantômes.",
     installKicker: "Guide d'installation",
@@ -289,7 +289,7 @@ const I18N: Record<string, Record<string, string>> = {
   de: {
     tagline: "Chrome- & Firefox-Erweiterung · Manifest V3",
     guide: "Installationsanleitung",
-    versionBadge: "v1.6 · Auto-Archiv & Ghost-Checker",
+    versionBadge: "v2.0",
     heroLead: "Tabs gehortet?",
     heroAccent: "Erklären Sie Bankrott.",
     sub: "Ein Klick speichert alle offenen Tabs in einer Sitzung, schließt sie und gibt RAM frei. Jederzeit wiederherstellen, kein Konto nötig.",
@@ -315,7 +315,7 @@ const I18N: Record<string, Record<string, string>> = {
     faq6q: "Wie funktioniert das Google-Drive-Backup?",
     faq6a: "Optional. In den Optionen fügen Sie Ihre eigene Google-OAuth-Client-ID ein und melden sich an — TabBankruptcy speichert einen Snapshot im versteckten appDataFolder (nur diese Erweiterung darf ihn lesen). Auf jedem Browser wiederherstellbar. Ohne Aktivierung verlassen keine Daten Ihr Gerät.",
     faq7q: "Wie funktioniert die PIN-Sperre?",
-    faq7a: "PIN in den Optionen setzen — die Popup fragt bei jedem Öffnen danach. Gehasht mit Salt und PBKDF2-SHA256 (250k Iterationen), nie im Klartext. Vergessen? Erweiterungsdaten unter chrome://extensions löschen.",
+    faq7a: "PIN in den Optionen setzen — die Popup fragt bei jedem Öffnen danach. Gehasht mit Salt und PBKDF2-SHA256 (100k Iterationen), nie im Klartext. Vergessen? Erweiterungsdaten unter chrome://extensions löschen.",
     faq8q: "Was sind Domain-Regeln?",
     faq8a: "In den Optionen fügen Sie Domains hinzu, die nie automatisch archiviert werden (z. B. Ihr Posteingang), und solche, die immer angepinnt bleiben. Gilt für Auto-Archiv und Ghost-Checker.",
     installKicker: "Installationsanleitung",
@@ -370,7 +370,7 @@ const I18N: Record<string, Record<string, string>> = {
   ar: {
     tagline: "امتداد كروم وفَيَرفوكس · Manifest V3",
     guide: "طريقة التثبيت",
-    versionBadge: "v1.6 · الأرشفة التلقائية وفاحص الأشباح",
+    versionBadge: "v2.0",
     heroLead: "تكدس علاماتك؟",
     heroAccent: "أعلن الإفلاس.",
     sub: "بنقرة واحدة يحفظ كل علامة في جلسة، ويغلقها جميعًا، ويحرر الذاكرة. استعد في أي وقت، بدون حساب.",
@@ -451,7 +451,7 @@ const I18N: Record<string, Record<string, string>> = {
   zh: {
     tagline: "Chrome 与 Firefox 扩展 · Manifest V3",
     guide: "如何安装",
-    versionBadge: "v1.6 · 自动归档与幽灵检查",
+    versionBadge: "v2.0",
     heroLead: "标签太多？",
     heroAccent: "宣告破产。",
     sub: "一键将所有标签保存为命名会话，全部关闭并释放内存。随时恢复，无需账户。",
@@ -532,7 +532,7 @@ const I18N: Record<string, Record<string, string>> = {
   pt: {
     tagline: "Extensão do Chrome e Firefox · Manifest V3",
     guide: "Como instalar",
-    versionBadge: "v1.6 · Auto-Arquivo e Verificador de Fantasmas",
+    versionBadge: "v2.0",
     heroLead: "Acumulando abas?",
     heroAccent: "Declare falência.",
     sub: "Um clique salva cada aba em uma sessão, fecha todas e libera sua RAM. Restaure quando quiser, sem conta.",
@@ -558,7 +558,7 @@ const I18N: Record<string, Record<string, string>> = {
     faq6q: "Como funciona o backup no Google Drive?",
     faq6a: "Opcional. Em Opções cole seu próprio Client ID OAuth do Google e faça login — a extensão envia um snapshot para a pasta oculta appDataFolder do Drive (só esta extensão lê). Restaure em qualquer navegador. Nada sai do seu dispositivo sem ativação.",
     faq7q: "Como funciona a trava por PIN?",
-    faq7a: "Defina um PIN em Opções e a popup pede a cada abertura. Ele é salgado e hasheado com PBKDF2-SHA256 (250k iterações) — nunca em texto puro. Esqueceu? Remova os dados da extensão em chrome://extensions.",
+    faq7a: "Defina um PIN em Opções e a popup pede a cada abertura. Ele é salgado e hasheado com PBKDF2-SHA256 (100k iterações) — nunca em texto puro. Esqueceu? Remova os dados da extensão em chrome://extensions.",
     faq8q: "O que são regras por domínio?",
     faq8a: "Em Opções você adiciona domínios que nunca devem ser auto-arquivados (por exemplo seu email) e domínios que devem permanecer fixados. Valem para Auto-Arquivo e o Verificador de Fantasmas.",
     installKicker: "Como instalar",
@@ -613,7 +613,7 @@ const I18N: Record<string, Record<string, string>> = {
   ja: {
     tagline: "Chrome & Firefox 拡張機能 · Manifest V3",
     guide: "インストール手順",
-    versionBadge: "v1.6 · 自動アーカイブ & ゴーストチェッカー",
+    versionBadge: "v2.0",
     heroLead: "タブが多すぎる？",
     heroAccent: "破産宣告を。",
     sub: "1クリックで全タブをセッションに保存し、すべて閉じてメモリを解放。いつでも復元、アカウント不要。",
@@ -777,22 +777,22 @@ function Home() {
       </header>
 
       <section className="relative overflow-hidden border-b border-neutral-200 dark:border-neutral-900">
-        <div className="mx-auto max-w-5xl px-4 sm:px-6 py-14 sm:py-20 relative">
+        <div className="mx-auto grid max-w-5xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1fr_340px]">
+          <div>
           <span className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 dark:border-neutral-800 bg-white/60 dark:bg-neutral-900/60 px-3 py-1 text-[11px] font-medium text-neutral-600 dark:text-neutral-400">
             <Sparkles size={11} /> {T("versionBadge")}
           </span>
-          <h2 className="mt-5 text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05]">
+          <h2 className="mt-5 text-4xl sm:text-6xl font-extrabold tracking-tight leading-none">
             {T("heroLead")}
             <br />
             <span className="relative inline-block">
               <span className="relative z-10">{T("heroAccent")}</span>
-              <span className="absolute inset-x-0 bottom-1 h-3 bg-neutral-900/10 dark:bg-white/15 -z-0" />
             </span>
           </h2>
           <p className="mt-5 max-w-xl text-base sm:text-lg text-neutral-600 dark:text-neutral-400">{T("sub")}</p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <button onClick={() => download("chromium")} className="inline-flex items-center gap-2 rounded-xl bg-neutral-900 text-white dark:bg-white dark:text-neutral-900 px-5 py-3 font-semibold hover:opacity-90 active:scale-[0.98] transition shadow-sm">
+            <button onClick={() => download("chromium")} className="inline-flex items-center gap-2 rounded-xl bg-[#d6281f] text-white px-5 py-3 font-semibold hover:brightness-110 active:scale-[0.98] transition">
               <Download size={18} />{T("downloadChromium")}
             </button>
             <button onClick={() => download("firefox")} className="inline-flex items-center gap-2 rounded-xl border border-neutral-200 dark:border-neutral-800 px-5 py-3 font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-900 active:scale-[0.98] transition">
@@ -808,8 +808,13 @@ function Home() {
             <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-[11px] text-neutral-500">
               <Chip>Chrome</Chip><Chip>Edge</Chip><Chip>Brave</Chip><Chip>Opera</Chip>
               <Chip>Vivaldi</Chip><Chip>Arc</Chip><Chip>Kiwi (Android)</Chip>
-              <Chip>Firefox</Chip><Chip>Firefox for Android</Chip>
+              <Chip>Firefox</Chip>
             </div>
+          </div>
+          </div>
+          <div className="mx-auto w-full max-w-[340px] overflow-hidden rounded-2xl border-2 border-neutral-900 dark:border-neutral-700">
+            <img src="/popup.webp" width={400} height={600} alt={T("f1t")} className="block h-auto w-full dark:hidden" />
+            <img src="/popup-dark.webp" width={400} height={600} alt={T("f1t")} className="hidden h-auto w-full dark:block" />
           </div>
         </div>
       </section>

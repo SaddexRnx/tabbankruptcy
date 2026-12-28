@@ -3,6 +3,8 @@ export const SETTINGS_KEY = "tb_settings";
 export const AUTO_ARCHIVE_KEY = "tb_auto_archive";
 export const ACTIVITY_KEY = "tb_activity";
 export const ACTIVITY_MAX = 500;
+export const UNDO_KEY = "tb_undo";
+export const SYNC_ERROR_KEY = "tb_sync_error";
 
 export const DEFAULT_SETTINGS = {
   namePrefix: "Session",
@@ -116,13 +118,13 @@ export const buildName = (settings) => {
   const d = new Date();
   const prefix = settings.namePrefix?.trim() || "Session";
   if (settings.dateFormat === "iso")
-    return `${prefix} — ${d.toISOString().slice(0, 16).replace("T", " ")}`;
+    return `${prefix}, ${d.toISOString().slice(0, 16).replace("T", " ")}`;
   if (settings.dateFormat === "time")
-    return `${prefix} — ${d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`;
+    return `${prefix}, ${d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`;
   const month = d.toLocaleString("en-US", { month: "short" });
   const hh = d.getHours().toString().padStart(2, "0");
   const mm = d.getMinutes().toString().padStart(2, "0");
-  return `${prefix} — ${month} ${d.getDate()}, ${hh}:${mm}`;
+  return `${prefix}, ${month} ${d.getDate()}, ${hh}:${mm}`;
 };
 
 export const shouldIncludeTab = (tab, settings) => {
@@ -156,7 +158,7 @@ export const upgradeSession = (s) => ({
   updatedAt: s.updatedAt || s.createdAt || Date.now(),
   notes: s.notes || "",
   tags: Array.isArray(s.tags) ? s.tags : [],
-  tabs: (s.tabs || []).map((t) => ({
+  tabs: (s.tabs || []).filter((t) => typeof t?.url === "string").map((t) => ({
     url: t.url,
     title: t.title || t.url,
     favIconUrl: t.favIconUrl || "",

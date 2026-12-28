@@ -1,8 +1,24 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource-variable/bricolage-grotesque";
 
 @custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-neutral-50: #f6f8fb;
+  --color-neutral-100: #e1e7f0;
+  --color-neutral-200: #c3cddd;
+  --color-neutral-300: #a9b5cb;
+  --color-neutral-400: #7f8caa;
+  --color-neutral-500: #56627f;
+  --color-neutral-600: #4a5674;
+  --color-neutral-700: #334063;
+  --color-neutral-800: #33416b;
+  --color-neutral-900: #101b3b;
+  --color-neutral-950: #0d1530;
+}
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
@@ -32,47 +48,47 @@
 
 :root {
   --radius: 0.5rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.15 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.15 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.15 0 0);
-  --primary: oklch(0.2 0 0);
-  --primary-foreground: oklch(0.98 0 0);
-  --secondary: oklch(0.96 0 0);
-  --secondary-foreground: oklch(0.2 0 0);
-  --muted: oklch(0.96 0 0);
-  --muted-foreground: oklch(0.5 0 0);
-  --accent: oklch(0.96 0 0);
-  --accent-foreground: oklch(0.2 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.9 0 0);
-  --input: oklch(0.9 0 0);
-  --ring: oklch(0.5 0 0);
+  --background: #eef1f6;
+  --foreground: #101b3b;
+  --card: #ffffff;
+  --card-foreground: #101b3b;
+  --popover: #ffffff;
+  --popover-foreground: #101b3b;
+  --primary: #101b3b;
+  --primary-foreground: #ffffff;
+  --secondary: #e1e7f0;
+  --secondary-foreground: #101b3b;
+  --muted: #e1e7f0;
+  --muted-foreground: #4a5674;
+  --accent: #e1e7f0;
+  --accent-foreground: #101b3b;
+  --destructive: #d6281f;
+  --destructive-foreground: #ffffff;
+  --border: #c3cddd;
+  --input: #c3cddd;
+  --ring: #101b3b;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.929 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
+  --background: #141d38;
+  --foreground: #ecf0fb;
+  --card: #1d2849;
+  --card-foreground: #ecf0fb;
+  --popover: #1d2849;
+  --popover-foreground: #ecf0fb;
+  --primary: #ecf0fb;
+  --primary-foreground: #141d38;
+  --secondary: #26335a;
+  --secondary-foreground: #ecf0fb;
+  --muted: #26335a;
+  --muted-foreground: #a9b5d3;
+  --accent: #26335a;
+  --accent-foreground: #ecf0fb;
+  --destructive: #ff6052;
+  --destructive-foreground: #1c0503;
+  --border: #33416b;
+  --input: #33416b;
+  --ring: #ecf0fb;
 }
 
 @layer base {
