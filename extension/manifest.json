@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "TabBankruptcy",
+  "version": "2.0.0",
+  "description": "Save every open tab, close them all, and open them again when you need them. Everything stays in your browser.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "downloads",
+    "alarms",
+    "sidePanel",
+    "notifications",
+    "identity",
+    "unlimitedStorage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "TabBankruptcy",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "options_page": "options.html",
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+B",
+        "mac": "Command+Shift+B"
+      },
+      "description": "Open TabBankruptcy"
+    },
+    "declare_bankruptcy": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+X",
+        "mac": "Command+Shift+X"
+      },
+      "description": "Save and close all tabs"
+    },
+    "restore_last": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+L",
+        "mac": "Command+Shift+L"
+      },
+      "description": "Open the last session again"
+    }
+  },
+  "optional_host_permissions": [
+    "https://*/*"
+  ]
+}

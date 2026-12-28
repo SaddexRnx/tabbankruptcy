@@ -1,0 +1,23 @@
+{
+  "name": "tab-bankruptcy",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:chromium": "BROWSER_TARGET=chromium OUT_DIR=dist vite build",
+    "build:firefox": "BROWSER_TARGET=firefox OUT_DIR=dist-firefox vite build",
+    "package": "bun run build:chromium && bun run build:firefox && bun scripts/zip.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.446.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.2.0",
+    "vite": "^7.3.8"
+  }
+}
