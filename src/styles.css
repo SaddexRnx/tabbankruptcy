@@ -47,6 +47,7 @@
 }
 
 :root {
+  color-scheme: light;
   --radius: 0.5rem;
   --background: #eef1f6;
   --foreground: #101b3b;
@@ -70,6 +71,8 @@
 }
 
 .dark {
+  /* Also stops phone browsers from recolouring an already dark page. */
+  color-scheme: dark;
   --background: #141d38;
   --foreground: #ecf0fb;
   --card: #1d2849;

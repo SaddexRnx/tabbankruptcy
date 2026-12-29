@@ -777,7 +777,7 @@ function Home() {
       </header>
 
       <section className="relative overflow-hidden border-b border-neutral-200 dark:border-neutral-900">
-        <div className="mx-auto grid max-w-5xl items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1fr_340px]">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div>
           <span className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 dark:border-neutral-800 bg-white/60 dark:bg-neutral-900/60 px-3 py-1 text-[11px] font-medium text-neutral-600 dark:text-neutral-400">
             <Sparkles size={11} /> {T("versionBadge")}
@@ -911,15 +911,15 @@ function Feature({ icon, title, body }: { icon: React.ReactNode; title: string; 
 function StepCard({ n, title, body, visual }: { n: number; title: string; body: React.ReactNode; visual: React.ReactNode }) {
   return (
     <div className="rounded-2xl border border-neutral-200 dark:border-neutral-800 overflow-hidden bg-white dark:bg-neutral-950">
-      <div className="grid md:grid-cols-[1fr_1.1fr]">
-        <div className="p-6 sm:p-7">
+      <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
+        <div className="min-w-0 p-5 sm:p-7">
           <div className="flex items-center gap-3">
             <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-neutral-900 text-white dark:bg-white dark:text-neutral-900 text-sm font-bold">{n}</span>
             <h5 className="text-lg font-semibold tracking-tight">{title}</h5>
           </div>
           <div className="mt-3 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400 space-y-2">{body}</div>
         </div>
-        <div className="bg-neutral-50 dark:bg-neutral-900/70 border-t md:border-t-0 md:border-l border-neutral-200 dark:border-neutral-800 p-5 flex items-center justify-center">{visual}</div>
+        <div className="bg-neutral-50 dark:bg-neutral-900/70 border-t md:border-t-0 md:border-l border-neutral-200 dark:border-neutral-800 p-5 min-w-0 flex items-center justify-center">{visual}</div>
       </div>
     </div>
   );
@@ -982,9 +982,9 @@ function FAQ({ q, children }: { q: string; children: React.ReactNode }) {
 function CopyBox({ text, T }: { text: string; T: TFn }) {
   const [copied, setCopied] = useState(false);
   return (
-    <button onClick={() => { navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 1200); }} className="mt-1 inline-flex items-center gap-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900 px-3 py-1.5 text-xs font-mono hover:bg-neutral-100 dark:hover:bg-neutral-800">
-      <code>{text}</code>
-      <span className="text-[10px] uppercase tracking-widest text-neutral-500">{copied ? T("copied") : T("clickToCopy")}</span>
+    <button onClick={() => { navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 1200); }} className="mt-1 inline-flex max-w-full items-center gap-2 rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900 px-3 py-1.5 text-xs font-mono hover:bg-neutral-100 dark:hover:bg-neutral-800">
+      <code className="min-w-0 break-all text-start">{text}</code>
+      <span className="shrink-0 text-[10px] uppercase tracking-widest text-neutral-500">{copied ? T("copied") : T("clickToCopy")}</span>
     </button>
   );
 }
